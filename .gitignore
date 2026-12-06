@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+/Recordings/
+/dist/
+*.mp4
+*.capture.json
+capture.json
+*.curl
+manifest.txt
+seg.txt
+segment.txt
+*.har
